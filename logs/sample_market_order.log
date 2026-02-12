@@ -1,0 +1,32 @@
+2026-02-12 13:32:19 | INFO     | trading_bot.setup_logging:57 | Logging initialized. Log file: logs\trading_bot_20260212_133219.log
+2026-02-12 13:32:19 | INFO     | trading_bot.__init__:74 | BinanceClient initialized (testnet: https://testnet.binancefuture.com)
+2026-02-12 13:32:19 | INFO     | trading_bot.place_order:93 | Validating order parameters...
+2026-02-12 13:32:19 | INFO     | trading_bot.place_order:98 | 
+=======================================================
+  ORDER REQUEST SUMMARY
+=======================================================
+  Symbol      : BTCUSDT
+  Side        : BUY
+  Type        : MARKET
+  Quantity    : 0.01
+=======================================================
+2026-02-12 13:32:19 | INFO     | trading_bot.place_order:118 | Sending order to Binance API...
+2026-02-12 13:32:19 | INFO     | trading_bot.place_order:211 | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01'}
+2026-02-12 13:32:19 | DEBUG    | trading_bot._request:129 | API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1770883339189, 'recvWindow': 5000}
+2026-02-12 13:32:20 | DEBUG    | trading_bot._request:142 | API Response: HTTP 200 | Body: {"orderId":12208640184,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"RAgJT3KES2Tqq9MQcmOFiR","price":"0.00","avgPrice":"0.00","origQty":"0.010","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTim
+2026-02-12 13:32:20 | INFO     | trading_bot.place_order:133 | 
+=======================================================
+  ORDER RESPONSE
+=======================================================
+  Order ID    : 12208640184
+  Symbol      : BTCUSDT
+  Side        : BUY
+  Type        : MARKET
+  Status      : NEW
+  Quantity    : 0.010
+  Executed Qty: 0.000
+  Time        : 1770883341443
+=======================================================
+2026-02-12 13:32:20 | INFO     | trading_bot.place_order:138 | 
+  ✓ Order placed successfully! Status: NEW
+

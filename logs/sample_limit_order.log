@@ -1,0 +1,34 @@
+2026-02-12 13:32:32 | INFO     | trading_bot.setup_logging:57 | Logging initialized. Log file: logs\trading_bot_20260212_133232.log
+2026-02-12 13:32:32 | INFO     | trading_bot.__init__:74 | BinanceClient initialized (testnet: https://testnet.binancefuture.com)
+2026-02-12 13:32:32 | INFO     | trading_bot.place_order:93 | Validating order parameters...
+2026-02-12 13:32:32 | INFO     | trading_bot.place_order:98 | 
+=======================================================
+  ORDER REQUEST SUMMARY
+=======================================================
+  Symbol      : ETHUSDT
+  Side        : SELL
+  Type        : LIMIT
+  Quantity    : 0.5
+  Price       : 4000.0
+=======================================================
+2026-02-12 13:32:32 | INFO     | trading_bot.place_order:118 | Sending order to Binance API...
+2026-02-12 13:32:32 | INFO     | trading_bot.place_order:211 | Placing order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.5', 'price': '4000.0', 'timeInForce': 'GTC'}
+2026-02-12 13:32:32 | DEBUG    | trading_bot._request:129 | API Request: POST https://testnet.binancefuture.com/fapi/v1/order | Params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.5', 'price': '4000.0', 'timeInForce': 'GTC', 'timestamp': 1770883352243, 'recvWindow': 5000}
+2026-02-12 13:32:32 | DEBUG    | trading_bot._request:142 | API Response: HTTP 200 | Body: {"orderId":8295356977,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"4ofnfnYCdCQMeMrc4fsjvJ","price":"4000.00","avgPrice":"0.00","origQty":"0.500","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTi
+2026-02-12 13:32:32 | INFO     | trading_bot.place_order:133 | 
+=======================================================
+  ORDER RESPONSE
+=======================================================
+  Order ID    : 8295356977
+  Symbol      : ETHUSDT
+  Side        : SELL
+  Type        : LIMIT
+  Status      : NEW
+  Quantity    : 0.500
+  Executed Qty: 0.000
+  Price       : 4000.00
+  Time        : 1770883353795
+=======================================================
+2026-02-12 13:32:32 | INFO     | trading_bot.place_order:138 | 
+  ✓ Order placed successfully! Status: NEW
+
